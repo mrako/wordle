@@ -7,10 +7,10 @@ const KEYBOARD_ROWS = [
 ];
 
 const keyStyles = {
-  [TILE_STATUS.CORRECT]: 'bg-green-600 text-white border-green-600',
-  [TILE_STATUS.PRESENT]: 'bg-yellow-500 text-white border-yellow-500',
-  [TILE_STATUS.ABSENT]: 'bg-gray-500 text-white border-gray-500 dark:bg-gray-600 dark:border-gray-600',
-  default: 'bg-gray-200 dark:bg-gray-700 text-gray-900 dark:text-white border-gray-200 dark:border-gray-700',
+  [TILE_STATUS.CORRECT]: 'bg-[#3A8B95] text-white border-[#3A8B95]',
+  [TILE_STATUS.PRESENT]: 'bg-[#FF3E9B] text-white border-[#FF3E9B]',
+  [TILE_STATUS.ABSENT]: 'bg-gray-400 text-white border-gray-400 dark:bg-gray-500 dark:border-gray-500',
+  default: 'bg-[#FF88BA]/30 dark:bg-[#FF88BA]/20 text-gray-900 dark:text-white border-[#FF88BA]/30 dark:border-[#FF88BA]/20',
 };
 
 export default function Keyboard({ onKey, letterStatuses }) {

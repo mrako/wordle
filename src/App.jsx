@@ -103,8 +103,8 @@ function App() {
   return (
     <div className="min-h-screen bg-white dark:bg-gray-900 flex flex-col">
       {/* Header */}
-      <header className="border-b border-gray-200 dark:border-gray-700 px-4 py-3 flex items-center justify-center">
-        <h1 className="text-2xl font-bold tracking-widest uppercase text-gray-900 dark:text-white">
+      <header className="border-b-2 border-[#FF88BA] px-4 py-3 flex items-center justify-center">
+        <h1 className="text-2xl font-bold tracking-widest uppercase text-[#FF3E9B]">
           Wordle
         </h1>
       </header>
@@ -125,7 +125,7 @@ function App() {
           {gameState !== GAME_STATE.PLAYING && (
             <button
               onClick={handleNewGame}
-              className="px-6 py-2 bg-green-600 hover:bg-green-700 text-white font-bold rounded uppercase tracking-wider transition-colors"
+              className="px-6 py-2 bg-[#66D0BC] hover:bg-[#3A8B95] text-white font-bold rounded uppercase tracking-wider transition-colors"
             >
               New Game
             </button>
